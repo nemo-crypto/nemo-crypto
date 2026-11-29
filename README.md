@@ -1,6 +1,6 @@
 <p align="center">
   <picture> 
-    <img src="./assets/hero-laser-stage.svg" alt="Hi, I'm Nemo — Full-Stack Developer, Web3 Builder, and Professional Debugger. From pixels to pipelines, wallets to workflows." width="100%" />
+    <img src="./assets/hero-led-stage.svg" alt="Hi, I'm Nemo — Full-Stack Developer, Web3 Builder, and Professional Debugger. From pixels to pipelines, wallets to workflows." width="100%" />
   </picture>
 </p>
 

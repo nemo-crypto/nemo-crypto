@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
 <title id="title">Nemo — Full Stack. On Chain. Beyond the Browser.</title>
-<desc id="desc">An animated cyber console with neon orbital paths, connected stack nodes, a cel-shaded dancer in a black suit performing a moonwalk, side glides, kicks, and a hat-tip pose under choreographed stage lights, and a decorative market waveform. Full-stack development, mobile apps, blockchain data, and agent automation.</desc>
+<desc id="desc">An animated cyber console with neon orbital paths, connected stack nodes, a cel-shaded dancer in a black suit performing a moonwalk, side glides, kicks, and a hat-tip pose on a stage with animated LED walls, lasers, and a light-up floor, and a decorative market waveform. Full-stack development, mobile apps, blockchain data, and agent automation.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#060b16"/><stop offset=".6" stop-color="#0c1027"/><stop offset="1" stop-color="#140c29"/></linearGradient>
   <linearGradient id="neon"><stop stop-color="#42f8d0"/><stop offset=".5" stop-color="#63b3ff"/><stop offset="1" stop-color="#d27bff"/></linearGradient>
@@ -47,6 +47,36 @@
     <stop offset=".38" stop-color="#ffbc5d" stop-opacity=".42" />
     <stop offset="1" stop-color="#f69c42" stop-opacity="0" />
   </radialGradient>
+  <linearGradient id="stage-wall-fill" x2="1" y2="1">
+    <stop stop-color="#102e5b" />
+    <stop offset=".49" stop-color="#121731" />
+    <stop offset="1" stop-color="#33194b" />
+  </linearGradient>
+  <linearGradient id="stage-tube-paint" x1="0" x2="0" y1="1" y2="0">
+    <stop stop-color="#2b64ed" />
+    <stop offset=".56" stop-color="#46cdfb" />
+    <stop offset="1" stop-color="#d9ffff" />
+  </linearGradient>
+  <linearGradient id="stage-tube-pink" x1="0" x2="0" y1="1" y2="0">
+    <stop stop-color="#7433e4" />
+    <stop offset=".57" stop-color="#f467ea" />
+    <stop offset="1" stop-color="#ffe0ff" />
+  </linearGradient>
+  <linearGradient id="stage-grid-fade" x1="0" x2="0" y1="0" y2="1">
+    <stop stop-color="#fff" stop-opacity=".22" />
+    <stop offset=".63" stop-color="#fff" stop-opacity=".74" />
+    <stop offset="1" stop-color="#fff" stop-opacity=".35" />
+  </linearGradient>
+  <pattern id="stage-led-matrix" width="7" height="7" patternUnits="userSpaceOnUse">
+    <rect x="2" y="2" width="2" height="2" rx=".4" fill="#b6bbff" opacity=".31" />
+  </pattern>
+  <path id="stage-wall-shape" d="M-95-245L-76-264H76L95-245V-64L76-43H-76L-95-64Z" />
+  <clipPath id="stage-wall-clip"><use href="#stage-wall-shape" /></clipPath>
+  <path id="stage-grid-shape" d="M-77-35H77L137 43H-137Z" />
+  <clipPath id="stage-grid-clip"><use href="#stage-grid-shape" /></clipPath>
+  <mask id="stage-grid-mask" x="-140" y="-36" width="280" height="80" maskUnits="userSpaceOnUse">
+    <rect x="-140" y="-36" width="280" height="80" fill="url(#stage-grid-fade)" />
+  </mask>
   <clipPath id="frame"><rect x="1" y="1" width="1198" height="518" rx="24"/></clipPath>
 </defs>
 <style>
@@ -818,13 +848,63 @@
   .stage-follow-warm{animation:stage-warm var(--dance)}
   .stage-floor-follow{animation:dance-shadow var(--footwork)}
   .stage-leds{animation:stage-leds var(--dance)}
-  .stage-strips{animation:stage-strips var(--dance)}
   .stage-ring{animation:stage-ring var(--footwork)}
   .stage-fan{animation:stage-fan var(--dance)}
   .stage-kick-wave{animation:stage-kick-wave var(--footwork)}
   .stage-kick-echo{animation:stage-kick-echo var(--footwork)}
   .stage-gold-backlight{animation:stage-gold-backlight var(--dance)}
   .stage-floor-spokes{animation:stage-floor-spokes var(--footwork)}
+  .stage-wall-scan{animation:stage-wall-scan var(--dance)}
+  .stage-chevron-row{animation:stage-chevron-row var(--dance)}
+  .stage-wall-gold{animation:stage-warm var(--dance)}
+  .stage-tube-left{animation:stage-tube-left var(--dance)}
+  .stage-tube-right{animation:stage-tube-right var(--dance)}
+  .stage-grid-scan{animation:stage-grid-scan var(--footwork)}
+  .stage-rim-light{animation:stage-rim-light var(--dance)}
+  @keyframes stage-wall-scan{
+    0%,100%{transform:translateX(-63px);opacity:.45}
+    26%{transform:translateX(71px);opacity:.84}
+    41%{transform:translateX(-42px);opacity:.69}
+    50%{transform:translateX(59px);opacity:1}
+    60%{transform:translateX(-57px);opacity:.93}
+    74%,81%{transform:translateX(0);opacity:.17}
+    91%{transform:translateX(43px);opacity:.63}
+  }
+  @keyframes stage-chevron-row{
+    0%,100%{transform:translateY(0);opacity:.65}
+    23%{transform:translateY(24px);opacity:.85}
+    40%{transform:translateY(-24px);opacity:.92}
+    50%{transform:translateY(8px);opacity:.92}
+    60%{transform:translateY(-19px);opacity:.96}
+    74%,81%{transform:translateY(0);opacity:.24}
+  }
+  @keyframes stage-tube-left{
+    0%,100%{transform:scaleY(.74);opacity:.79}
+    15%{transform:scaleY(1);opacity:.98}
+    32%{transform:scaleY(.58);opacity:.73}
+    49%,60%{transform:scaleY(1);opacity:1}
+    75%,81%{transform:scaleY(.67);opacity:.46}
+  }
+  @keyframes stage-tube-right{
+    0%,100%{transform:scaleY(1);opacity:.96}
+    15%{transform:scaleY(.6);opacity:.78}
+    38%{transform:scaleY(.92);opacity:.93}
+    49%{transform:scaleY(.69);opacity:.74}
+    60%{transform:scaleY(1.02);opacity:1}
+    75%,81%{transform:scaleY(.6);opacity:.5}
+  }
+  @keyframes stage-grid-scan{
+    0%,44%,55%,100%{transform:translateY(-18px);opacity:0}
+    49%,60%{transform:translateY(-4px);opacity:1}
+    54%,68%{transform:translateY(49px);opacity:0}
+    74%,81%{transform:translateY(26px);opacity:.72}
+    88%{transform:translateY(49px);opacity:0}
+  }
+  @keyframes stage-rim-light{
+    0%,100%{filter:drop-shadow(-1px 0 2px #45c7ff88) drop-shadow(1px 0 2px #f769db66)}
+    49%,60%{filter:drop-shadow(-2px 0 3px #45c7ffbb) drop-shadow(2px 0 3px #f769db99)}
+    75%,81%{filter:drop-shadow(-1.5px 0 3px #ffce8299) drop-shadow(2px 0 3px #ffba64b3)}
+  }
   @keyframes stage-fan{
     0%,100%{transform:scaleX(.6);opacity:.58}
     14%{transform:scaleX(1);opacity:.96}
@@ -911,15 +991,6 @@
     60%{opacity:1}
     74%,80%{opacity:.82}
   }
-  @keyframes stage-strips{
-    0%,100%{transform:scaleY(.55);opacity:.33}
-    25%{transform:scaleY(.78);opacity:.58}
-    40%{transform:scaleY(1);opacity:.85}
-    45%{transform:scaleY(.67);opacity:.41}
-    50%,59%{transform:scaleY(1.15);opacity:1}
-    55%{transform:scaleY(.84);opacity:.6}
-    74%,80%{transform:scaleY(.7);opacity:.32}
-  }
   @keyframes stage-ring{to{stroke-dashoffset:-52}}
   @media(prefers-reduced-motion:reduce){.orbit,.pulse,.flow,.cursor,.core-glow{animation:none}.dancer *{animation-play-state:paused}}
 </style>
@@ -933,6 +1004,23 @@
 <g class="dancer" aria-hidden="true" transform="translate(623 393)">
   <g class="stage-lights">
     <ellipse cy="-149" rx="144" ry="190" fill="url(#stage-haze)" />
+    <g>
+      <use href="#stage-wall-shape" fill="url(#stage-wall-fill)" fill-opacity=".76" stroke="#8473d0" stroke-opacity=".65" stroke-width="1.2" />
+      <g clip-path="url(#stage-wall-clip)">
+        <rect x="-95" y="-264" width="190" height="221" fill="url(#stage-led-matrix)" />
+        <g class="stage-chevron-row" fill="none" stroke="url(#neon)" stroke-linecap="round">
+          <path d="M-111-232L0-177 111-232M-111-185L0-130 111-185M-111-138L0-83 111-138M-111-91L0-36 111-91" stroke-width="3" stroke-opacity=".61" filter="url(#stage-glow)" />
+          <path d="M-111-232L0-177 111-232M-111-185L0-130 111-185M-111-138L0-83 111-138M-111-91L0-36 111-91" stroke-width="1.25" stroke-opacity=".75" />
+        </g>
+        <g class="stage-wall-scan">
+          <path d="M-76-278L-46-278 87-28H57Z" fill="#61d7ff" opacity=".2" />
+          <path d="M-41-278L91-28" stroke="#c8f6ff" stroke-width="2.4" stroke-opacity=".65" filter="url(#stage-glow)" />
+          <path d="M-35-278L97-28" stroke="#f8a0ff" stroke-width="1.2" stroke-opacity=".66" />
+        </g>
+        <rect class="stage-wall-gold" x="-95" y="-265" width="190" height="224" fill="url(#stage-gold-halo)" />
+      </g>
+      <path d="M-95-217V-245L-76-264H-48M47-264H76L95-245V-218M-95-92V-64L-76-43H-48M47-43H76L95-64V-92" fill="none" stroke="url(#neon)" stroke-width="2.1" stroke-linecap="round" filter="url(#stage-glow)" />
+    </g>
     <g transform="translate(-17 -151)">
       <g class="stage-gold-backlight">
         <ellipse rx="93" ry="110" fill="url(#stage-gold-halo)" />
@@ -969,7 +1057,22 @@
         <use href="#stage-follow-cone" class="stage-follow-warm" fill="#ffbf6a" mask="url(#stage-follow-mask)" />
       </g>
     </g>
-    <path class="stage-strips" d="M-76-4V-39M-69-4V-61M-62-5V-32M61-5V-43M68-4V-71M75-3V-53" fill="none" stroke="url(#stage-strip)" stroke-width="2" stroke-linecap="round" />
+    <g class="stage-tube-left" fill="none" stroke-linecap="round">
+      <path d="M-106-12L-94-109M-96-13L-82-151M-85-15L-72-88" stroke="url(#stage-tube-paint)" stroke-width="4.4" filter="url(#stage-glow)" />
+      <path d="M-106-12L-94-109M-96-13L-82-151M-85-15L-72-88" stroke="#d6ffff" stroke-width="1.05" opacity=".85" />
+    </g>
+    <g class="stage-tube-right" fill="none" stroke-linecap="round">
+      <path d="M106-12L94-109M96-13L82-151M85-15L72-88" stroke="url(#stage-tube-pink)" stroke-width="4.4" filter="url(#stage-glow)" />
+      <path d="M106-12L94-109M96-13L82-151M85-15L72-88" stroke="#ffe0ff" stroke-width="1.05" opacity=".85" />
+    </g>
+    <g clip-path="url(#stage-grid-clip)" mask="url(#stage-grid-mask)">
+      <use href="#stage-grid-shape" fill="#172752" />
+      <path d="M-77-35L-137 43M-54-35L-102 43M-33-35L-66 43M-17-35L-32 43M0-35V43M17-35L32 43M33-35L66 43M54-35L102 43M77-35L137 43M-85-24H85M-92-13H92M-103 1H103M-115 17H115M-130 34H130" fill="none" stroke="url(#neon)" stroke-width="1.1" />
+      <g class="stage-grid-scan">
+        <path d="M-135-10H135V13H-135Z" fill="url(#stage-strip)" opacity=".62" />
+        <path d="M-135 13H135" stroke="#d7f8ff" stroke-width="2.8" filter="url(#stage-glow)" />
+      </g>
+    </g>
     <ellipse cy="0" rx="99" ry="18" fill="#151b48" stroke="#777ae8" stroke-opacity=".49" />
     <ellipse cy="0" rx="89" ry="12" fill="#131f48" stroke="#61c5ff" stroke-opacity=".4" />
     <g class="stage-floor-follow">
@@ -988,7 +1091,7 @@
     </g>
   </g>
   <ellipse class="dancer-shadow" rx="42" ry="5" fill="#050812" opacity=".75" />
-  <g transform="translate(0 -107)">
+  <g transform="translate(0 -107)" class="stage-rim-light">
     <g class="dancer-step">
       <!-- 大腿、膝盖和鞋依次嵌套，脚踝可以独立转动。 -->
       <g transform="translate(13 0)">
