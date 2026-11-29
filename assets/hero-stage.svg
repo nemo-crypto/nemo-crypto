@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
 <title id="title">Nemo — Full Stack. On Chain. Beyond the Browser.</title>
-<desc id="desc">An animated cyber console with neon orbital paths, connected stack nodes, a cel-shaded dancer in a black suit performing a moonwalk, side glides, kicks, and a hat-tip pose, and a decorative market waveform. Full-stack development, mobile apps, blockchain data, and agent automation.</desc>
+<desc id="desc">An animated cyber console with neon orbital paths, connected stack nodes, a cel-shaded dancer in a black suit performing a moonwalk, side glides, kicks, and a hat-tip pose under choreographed stage lights, and a decorative market waveform. Full-stack development, mobile apps, blockchain data, and agent automation.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#060b16"/><stop offset=".6" stop-color="#0c1027"/><stop offset="1" stop-color="#140c29"/></linearGradient>
   <linearGradient id="neon"><stop stop-color="#42f8d0"/><stop offset=".5" stop-color="#63b3ff"/><stop offset="1" stop-color="#d27bff"/></linearGradient>
@@ -8,10 +8,35 @@
   <radialGradient id="core"><stop stop-color="#1f3149"/><stop offset="1" stop-color="#0a1326"/></radialGradient>
   <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8498cb" stroke-opacity=".065"/></pattern>
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <radialGradient id="dance-floor">
-    <stop stop-color="#6a82e9" stop-opacity=".34" />
-    <stop offset="1" stop-color="#6a82e9" stop-opacity="0" />
+  <radialGradient id="stage-haze">
+    <stop stop-color="#5446d9" stop-opacity=".42" />
+    <stop offset=".55" stop-color="#3c34a3" stop-opacity=".22" />
+    <stop offset="1" stop-color="#3c34a3" stop-opacity="0" />
   </radialGradient>
+  <linearGradient id="stage-beam" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#fff" stop-opacity=".9" />
+    <stop offset=".23" stop-color="#fff" stop-opacity=".37" />
+    <stop offset=".75" stop-color="#fff" stop-opacity=".22" />
+    <stop offset="1" stop-color="#fff" stop-opacity=".06" />
+  </linearGradient>
+  <path id="stage-side-cone" d="M-3 0H3L52 283Q0 303-52 283Z" />
+  <mask id="stage-side-mask" x="-56" y="0" width="112" height="300" maskUnits="userSpaceOnUse">
+    <use href="#stage-side-cone" fill="url(#stage-beam)" />
+  </mask>
+  <path id="stage-follow-cone" d="M-3 0H3L43 290Q0 306-43 290Z" />
+  <mask id="stage-follow-mask" x="-46" y="0" width="92" height="305" maskUnits="userSpaceOnUse">
+    <use href="#stage-follow-cone" fill="url(#stage-beam)" />
+  </mask>
+  <radialGradient id="stage-floor">
+    <stop stop-color="#b1eaff" stop-opacity=".72" />
+    <stop offset=".55" stop-color="#5e82ff" stop-opacity=".42" />
+    <stop offset="1" stop-color="#5e82ff" stop-opacity="0" />
+  </radialGradient>
+  <linearGradient id="stage-strip" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#eea1ff" stop-opacity="0" />
+    <stop offset=".55" stop-color="#bf69ff" stop-opacity=".55" />
+    <stop offset="1" stop-color="#a4eaff" />
+  </linearGradient>
   <clipPath id="frame"><rect x="1" y="1" width="1198" height="518" rx="24"/></clipPath>
 </defs>
 <style>
@@ -775,6 +800,76 @@
     75%,78%{transform:scale(0.91,0.65)}
     89%{transform:scale(1.07,1.01)}
   }
+  /* 太空步用冷色追光，踢腿时灯带提亮，75–78% 的定格切暖光。 */
+  .stage-beam-left{animation:stage-sweep-left var(--dance)}
+  .stage-beam-right{animation:stage-sweep-right var(--dance)}
+  .stage-follow{animation:stage-follow var(--dance)}
+  .stage-follow-cool{animation:stage-cool var(--dance)}
+  .stage-follow-warm{animation:stage-warm var(--dance)}
+  .stage-floor-follow{animation:dance-shadow var(--footwork)}
+  .stage-leds{animation:stage-leds var(--dance)}
+  .stage-strips{animation:stage-strips var(--dance)}
+  .stage-ring{animation:stage-ring var(--footwork)}
+  @keyframes stage-sweep-left{
+    0%,100%{transform:rotate(-17deg);opacity:.54}
+    14%{transform:rotate(-9deg);opacity:.9}
+    29%{transform:rotate(-4deg);opacity:.68}
+    40%{transform:rotate(-20deg);opacity:.8}
+    53%{transform:rotate(-23deg);opacity:1}
+    67%{transform:rotate(-11deg);opacity:.64}
+    76%,80%{transform:rotate(-8deg);opacity:.25}
+    93%{transform:rotate(-16deg);opacity:.72}
+  }
+  @keyframes stage-sweep-right{
+    0%,100%{transform:rotate(12deg);opacity:.8}
+    16%{transform:rotate(19deg);opacity:.61}
+    30%{transform:rotate(24deg);opacity:.9}
+    43%{transform:rotate(12deg);opacity:.65}
+    60%{transform:rotate(8deg);opacity:1}
+    70%{transform:rotate(21deg);opacity:.76}
+    76%,80%{transform:rotate(22deg);opacity:.26}
+    93%{transform:rotate(9deg);opacity:.69}
+  }
+  @keyframes stage-follow{
+    0%,100%{transform:skewX(4deg)}
+    13%{transform:skewX(-1deg)}
+    29%{transform:skewX(-5.5deg)}
+    43%{transform:skewX(3.5deg)}
+    59%{transform:skewX(3deg)}
+    75%,81%{transform:skewX(-3.7deg)}
+  }
+  @keyframes stage-cool{
+    0%,100%{opacity:.82}
+    26%{opacity:1}
+    44%{opacity:.67}
+    59%{opacity:.94}
+    73%,81%{opacity:.18}
+    92%{opacity:.8}
+  }
+  @keyframes stage-warm{
+    0%,62%,92%,100%{opacity:0}
+    75%,80%{opacity:1}
+  }
+  @keyframes stage-leds{
+    0%,100%{opacity:.56}
+    28%{opacity:.7}
+    41%{opacity:.95}
+    46%{opacity:.53}
+    50%{opacity:1}
+    55%{opacity:.58}
+    60%{opacity:1}
+    74%,80%{opacity:.82}
+  }
+  @keyframes stage-strips{
+    0%,100%{transform:scaleY(.55);opacity:.33}
+    25%{transform:scaleY(.78);opacity:.58}
+    40%{transform:scaleY(1);opacity:.85}
+    45%{transform:scaleY(.67);opacity:.41}
+    50%,59%{transform:scaleY(1.15);opacity:1}
+    55%{transform:scaleY(.84);opacity:.6}
+    74%,80%{transform:scaleY(.7);opacity:.32}
+  }
+  @keyframes stage-ring{to{stroke-dashoffset:-52}}
   @media(prefers-reduced-motion:reduce){.orbit,.pulse,.flow,.cursor,.core-glow{animation:none}.dancer *{animation-play-state:paused}}
 </style>
 <g clip-path="url(#frame)">
@@ -785,9 +880,41 @@
 <path d="M24 1H1176" stroke="url(#neon)" stroke-width="3"/>
 <!-- 角色和投影共用同一舞步节拍。 -->
 <g class="dancer" aria-hidden="true" transform="translate(623 393)">
-  <ellipse cy="0" rx="86" ry="13" fill="url(#dance-floor)" />
-  <ellipse cy="0" rx="72" ry="8" fill="none" stroke="#83d8ed" stroke-opacity=".2" />
-  <path d="M-65 3Q-47 11-19 10M33-8Q53-7 65-3" fill="none" stroke="url(#neon)" stroke-opacity=".7" stroke-linecap="round" />
+  <g class="stage-lights">
+    <ellipse cy="-149" rx="144" ry="190" fill="url(#stage-haze)" />
+    <g transform="translate(-91 -282)">
+      <g class="stage-beam-left">
+        <use href="#stage-side-cone" fill="#1c9aff" mask="url(#stage-side-mask)" />
+        <path d="M-3 0H3L27 282Q0 288-27 282Z" fill="#89dbff" opacity=".12" />
+        <path d="M-7-1H7" stroke="#adf5ff" stroke-width="3" stroke-linecap="round" filter="url(#glow)" />
+      </g>
+    </g>
+    <g transform="translate(95 -288)">
+      <g class="stage-beam-right">
+        <use href="#stage-side-cone" fill="#c94eff" mask="url(#stage-side-mask)" />
+        <path d="M-3 0H3L25 285Q0 293-25 285Z" fill="#f9b0ff" opacity=".12" />
+        <path d="M-7-1H7" stroke="#fbc2ff" stroke-width="3" stroke-linecap="round" filter="url(#glow)" />
+      </g>
+    </g>
+    <g transform="translate(0 -297)">
+      <g class="stage-follow">
+        <use href="#stage-follow-cone" class="stage-follow-cool" fill="#85caff" mask="url(#stage-follow-mask)" />
+        <use href="#stage-follow-cone" class="stage-follow-warm" fill="#ffbf6a" mask="url(#stage-follow-mask)" />
+      </g>
+    </g>
+    <path class="stage-strips" d="M-76-4V-39M-69-4V-61M-62-5V-32M61-5V-43M68-4V-71M75-3V-53" fill="none" stroke="url(#stage-strip)" stroke-width="2" stroke-linecap="round" />
+    <ellipse cy="0" rx="99" ry="18" fill="#151b48" stroke="#777ae8" stroke-opacity=".49" />
+    <ellipse cy="0" rx="89" ry="12" fill="#131f48" stroke="#61c5ff" stroke-opacity=".4" />
+    <g class="stage-floor-follow">
+      <ellipse rx="61" ry="14" fill="url(#stage-floor)" />
+      <ellipse class="stage-follow-warm" rx="40" ry="6" fill="#ffd798" opacity=".55" />
+    </g>
+    <g class="stage-leds" fill="none">
+      <ellipse cy="-.5" rx="91" ry="14" stroke="url(#neon)" stroke-width="2.5" filter="url(#glow)" />
+      <ellipse class="stage-ring" cy="-.5" rx="92" ry="14" pathLength="416" stroke="url(#neon)" stroke-width="1.8" stroke-dasharray="24 12 5 11" stroke-linecap="round" />
+      <path d="M-83 9Q-72 15-52 16M-42 17Q0 22 41 17M52 16Q72 15 83 9" stroke="url(#neon)" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+  </g>
   <ellipse class="dancer-shadow" rx="42" ry="5" fill="#050812" opacity=".75" />
   <g transform="translate(0 -107)">
     <g class="dancer-step">

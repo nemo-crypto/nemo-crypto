@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <img src="./assets/hero-dance-routine.svg" alt="你好，我是 Nemo：全栈开发者、Web3 构建者，也是专业 Debugger。从像素到数据管道，从钱包到工作流。" width="100%" />
+    <img src="./assets/hero-stage.svg" alt="你好，我是 Nemo：全栈开发者、Web3 构建者，也是专业 Debugger。从像素到数据管道，从钱包到工作流。" width="100%" />
   </picture>
 </p>
 
