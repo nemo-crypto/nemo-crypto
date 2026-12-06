@@ -79,62 +79,15 @@ After the first run, try one exercise that matches what you want to learn.
   <img src="./assets/stack.svg" alt="Animated capability modules: web interface scanning, mobile signal pulses, backend data streaming, and agent workflow orchestration." width="100%" />
 </picture>
 
-<details open>
-<summary><strong>Inspect the stack · frameworks, services, and platform details</strong></summary>
-
-**Frontend — where people meet the product**
-
-TypeScript · JavaScript · React · **Next.js** · Vue · **Nuxt** · Angular
-
-HTML5 · CSS3 · Sass/SCSS · Vite · Webpack
-
-Responsive layouts, trading interfaces, data visualization, and real-time interactions. And yes, I survived AngularJS.
-
-**Mobile & Mini Apps — more platforms, same attention to detail**
-
-- **Flutter / Dart** — cross-platform iOS and Android apps, reusable widgets, and mobile UI development.
-- **React Native / TypeScript** — mobile apps that bring the React ecosystem beyond the browser, with shared application logic and platform-specific interactions.
-- **Telegram Mini Apps** — web apps inside Telegram, with host integration, launch flows, and backend connectivity.
-- **WeChat Mini Programs** — mini program interfaces, page lifecycles, platform APIs, and backend integration.
-
-Different platforms, different lifecycles. My coffee routine remains compatible with all of them.
-
-**Backend — where the button’s promises get fulfilled**
-
-- **Go** — concurrent services, on-chain data pipelines, event indexing, market data aggregation, and WebSocket APIs.
-- **Rust** — performance-sensitive components and blockchain tooling. The compiler asks tough questions before production does.
-- **Node.js / TypeScript** — API services, backend-for-frontend (BFF) layers, and integrations that connect different parts of the product.
-
-**Data & Integration — keeping everything in sync**
-
-REST APIs · WebSockets · Blockchain RPC · Event processing
-
-Data normalization · Historical backfills · Deduplication · Reconnect recovery
-
-**Tools & Design**
-
-Git · VS Code · Figma — and a little inspiration from Dribbble.
-
-</details>
+- **Frontend** · TypeScript, React / Next.js, Vue / Nuxt, Angular
+- **Mobile & mini apps** · Flutter, React Native, Telegram Mini Apps, WeChat Mini Programs
+- **Backend & data** · Go, Rust, Node.js, WebSockets, blockchain RPC and event indexing
 
 <a name="agents"></a>
 
 ## 🤖 AI Agents & Automation
 
-<details open>
-<summary><strong>Explore my agent and automation experiments</strong></summary>
-
-Exploring ways to turn repetitive work into useful, inspectable workflows.
-
-- **LangChain / LangGraph** — tool integrations and stateful, multi-step agent workflows.
-- **Mastra** — agents and workflows that fit naturally into a TypeScript stack.
-- **n8n** — connecting AI, APIs, and everyday business processes.
-
-Areas I’m exploring include on-chain research, market summaries, event alerts, and engineering automation.
-
-The goal: fewer copy-paste rituals, more time for problems worth solving.
-
-</details>
+I use **LangChain / LangGraph**, **Mastra**, and **n8n** to explore on-chain research, market summaries, event alerts, and engineering automation.
 
 <a name="off-duty"></a>
 

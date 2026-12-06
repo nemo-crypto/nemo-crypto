@@ -79,62 +79,15 @@
   <img src="./assets/stack.svg" alt="动态能力模块：Web 界面扫描、移动端信号脉冲、后端数据流和 Agent 工作流编排。" width="100%" />
 </picture>
 
-<details open>
-<summary><strong>框架、服务与平台实践</strong></summary>
-
-**前端：用户与产品相遇的地方**
-
-TypeScript · JavaScript · React · **Next.js** · Vue · **Nuxt** · Angular
-
-HTML5 · CSS3 · Sass/SCSS · Vite · Webpack
-
-响应式布局、交易界面、数据可视化和实时交互。没错，我也从 AngularJS 时代走过来了。
-
-**移动端与小程序：平台更多，对细节的关注不变**
-
-- **Flutter / Dart**：iOS / Android 跨平台 App、可复用组件和移动界面开发。
-- **React Native / TypeScript**：把 React 生态带到浏览器之外，复用应用逻辑，适配平台交互。
-- **Telegram Mini Apps**：运行在 Telegram 内的 Web 应用、宿主平台集成、启动流程与后端连接。
-- **微信小程序**：页面与生命周期、平台 API 和后端集成。
-
-不同平台有不同生命周期。我的咖啡习惯倒是全平台兼容。
-
-**后端：兑现按钮承诺的地方**
-
-- **Go**：并发服务、链上数据管道、事件索引、行情聚合和 WebSocket API。
-- **Rust**：性能敏感组件和区块链工具。编译器会抢在生产环境之前，先问几个难题。
-- **Node.js / TypeScript**：API 服务、面向前端的后端服务（BFF），以及连接产品各部分的集成层。
-
-**数据与集成：让各个环节保持同步**
-
-REST API · WebSocket · 区块链 RPC · 事件处理
-
-数据规范化 · 历史数据回补 · 去重 · 重连恢复
-
-**工具与设计**
-
-Git · VS Code · Figma，以及偶尔从 Dribbble 找到的一点灵感。
-
-</details>
+- **前端** · TypeScript、React / Next.js、Vue / Nuxt、Angular
+- **移动端与小程序** · Flutter、React Native、Telegram Mini Apps、微信小程序
+- **后端与数据** · Go、Rust、Node.js、WebSocket、区块链 RPC 和事件索引
 
 <a name="agents"></a>
 
 ## 🤖 AI Agent 与自动化
 
-<details open>
-<summary><strong>Agent 与自动化实践探索</strong></summary>
-
-探索如何把重复工作变成有用、可检查的工作流。
-
-- **LangChain / LangGraph**：工具集成，以及有状态、多步骤的 Agent 工作流。
-- **Mastra**：融入 TypeScript 技术栈的 Agent 与工作流。
-- **n8n**：连接 AI、API 和日常业务流程。
-
-正在探索的方向包括链上研究、市场摘要、事件提醒和研发自动化。
-
-目标很朴素：少一点复制粘贴，多一点时间解决值得解决的问题。
-
-</details>
+用 **LangChain / LangGraph**、**Mastra** 和 **n8n** 探索链上研究、行情摘要、事件提醒和研发自动化。
 
 <a name="off-duty"></a>
 
