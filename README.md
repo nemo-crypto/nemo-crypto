@@ -63,6 +63,14 @@ My work spans public blockchain applications, prediction markets, and exchange p
 
 If you are new to the stack, start with [express](https://github.com/nemo-crypto/express) to follow a request through an API, then try [Next.js](https://github.com/nemo-crypto/Next.js) to see how a page consumes data. For Web3, start with the [Web3 course](https://github.com/nemo-crypto/Web3), then run the local escrow tests in [SmartContract](https://github.com/nemo-crypto/SmartContract).
 
+After the first run, try one exercise that matches what you want to learn.
+
+| Practice | Start here |
+| --- | --- |
+| Follow a request through an API and inspect the responses | [Express task API](https://github.com/nemo-crypto/express#走一遍任务-api-的成功与失败) |
+| Export, import, and validate a data file | [OpenLayers GeoJSON](https://github.com/nemo-crypto/openlayers#对比合法点与越界坐标) |
+| Read a transaction receipt and explain the UI states | [Web3 course](https://github.com/nemo-crypto/Web3#用交易回执写一张状态表) |
+
 ### Frontend and mobile
 
 | Project | First exercise |
