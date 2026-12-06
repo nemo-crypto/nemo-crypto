@@ -61,11 +61,42 @@
 
 ## 📚 项目入口
 
-| 项目 | 可以学习的内容 |
-| :--- | :--- |
-| [monorepo](https://github.com/nemo-crypto/monorepo) | pnpm 工作区、TypeScript 共享包、依赖边界与 CI。 |
-| [express](https://github.com/nemo-crypto/express) | Express 5 REST API、请求校验、分页与接口测试。 |
-| [QA-Automation](https://github.com/nemo-crypto/QA-Automation) | 使用 Playwright、Appium 与 pytest 开展 Web、API 和移动端测试。 |
+### 前端与跨端
+
+| 项目 | 第一个练习 |
+| --- | --- |
+| [Next.js](https://github.com/nemo-crypto/Next.js) | 试多语言行情与 SSR 实验 |
+| [Nuxt.js](https://github.com/nemo-crypto/Nuxt.js) | 从区块列表进入详情，再试搜索 |
+| [angular6-material](https://github.com/nemo-crypto/angular6-material) | 用 Material 和 Signals 新增课程 |
+| [qiankun](https://github.com/nemo-crypto/qiankun) | 在 Vue、React 与原生子应用之间流转工单 |
+| [openlayers](https://github.com/nemo-crypto/openlayers) | 画图并导出 GeoJSON |
+| [activity-dev-plug-in](https://github.com/nemo-crypto/activity-dev-plug-in) | 练习 React 表单、表格和本地合约交互 |
+| [flutter-app](https://github.com/nemo-crypto/flutter-app) | 先在浏览器运行 Flutter 任务示例 |
+| [uni-app](https://github.com/nemo-crypto/uni-app) | 用静态服务预览历史 MUI 页面 |
+
+### 工程与测试
+
+| 项目 | 第一个练习 |
+| --- | --- |
+| [monorepo](https://github.com/nemo-crypto/monorepo) | 构建 pnpm 工作区里的共享包和应用 |
+| [express](https://github.com/nemo-crypto/express) | 创建、更新并查询一条任务 |
+| [bit-request](https://github.com/nemo-crypto/bit-request) | 用 Axios 请求封装接一条测试接口 |
+| [bit-utils](https://github.com/nemo-crypto/bit-utils) | 运行 LRU 和缓存到期示例 |
+| [QA-Automation](https://github.com/nemo-crypto/QA-Automation) | 从本地 API 测试开始，再运行浏览器用例 |
+| [sentry-react](https://github.com/nemo-crypto/sentry-react) | 在本地观察台查看脱敏异常 |
+| [agent](https://github.com/nemo-crypto/agent) | 从全栈任务示例或 Go 钱包监控切入 |
+| [face-recognition-app](https://github.com/nemo-crypto/face-recognition-app) | 启动 Go 服务和 Web 核验页面 |
+
+### Web3、行情与支付
+
+| 项目 | 第一个练习 |
+| --- | --- |
+| [Web3](https://github.com/nemo-crypto/Web3) | 从钱包、交易确认和链上浏览器学起 |
+| [SmartContract](https://github.com/nemo-crypto/SmartContract) | 运行本地交付订单托管测试 |
+| [tg-dapp-frontend-template](https://github.com/nemo-crypto/tg-dapp-frontend-template) | 先预览积分流程，再部署到 Telegram |
+| [SignalAtlas](https://github.com/nemo-crypto/SignalAtlas) | 对照信号总览和大额成交监控的数据 |
+| [gogogo](https://github.com/nemo-crypto/gogogo) | 从 Go 测试进入模拟交易看板 |
+| [pay](https://github.com/nemo-crypto/pay) | 用 mock 收银台走通一笔本地订单 |
 
 <a name="stack"></a>
 

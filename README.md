@@ -61,11 +61,42 @@ My work spans public blockchain applications, prediction markets, and exchange p
 
 ## 📚 Projects to Explore
 
-| Project | What you can learn |
-| :--- | :--- |
-| [monorepo](https://github.com/nemo-crypto/monorepo) | pnpm workspaces, shared TypeScript packages, dependency boundaries, and CI. |
-| [express](https://github.com/nemo-crypto/express) | Express 5 REST APIs, request validation, pagination, and API tests. |
-| [QA-Automation](https://github.com/nemo-crypto/QA-Automation) | Playwright, Appium, and pytest workflows for web, API, and mobile testing. |
+### Frontend and mobile
+
+| Project | First exercise |
+| --- | --- |
+| [Next.js](https://github.com/nemo-crypto/Next.js) | Explore localized market pages and SSR demos |
+| [Nuxt.js](https://github.com/nemo-crypto/Nuxt.js) | Open a block from the explorer and find it with search |
+| [angular6-material](https://github.com/nemo-crypto/angular6-material) | Add a course with Angular Material and Signals |
+| [qiankun](https://github.com/nemo-crypto/qiankun) | Move a ticket through Vue, React, and vanilla micro-apps |
+| [openlayers](https://github.com/nemo-crypto/openlayers) | Draw on a map and export GeoJSON |
+| [activity-dev-plug-in](https://github.com/nemo-crypto/activity-dev-plug-in) | Try React forms, tables, and local contract interactions |
+| [flutter-app](https://github.com/nemo-crypto/flutter-app) | Run the Flutter task demo in a browser |
+| [uni-app](https://github.com/nemo-crypto/uni-app) | Preview legacy MUI pages with a static server |
+
+### Engineering and testing
+
+| Project | First exercise |
+| --- | --- |
+| [monorepo](https://github.com/nemo-crypto/monorepo) | Build shared packages and apps in a pnpm workspace |
+| [express](https://github.com/nemo-crypto/express) | Create, update, and retrieve a task |
+| [bit-request](https://github.com/nemo-crypto/bit-request) | Connect a test endpoint with the Axios wrapper |
+| [bit-utils](https://github.com/nemo-crypto/bit-utils) | Run LRU and cache-expiration examples |
+| [QA-Automation](https://github.com/nemo-crypto/QA-Automation) | Start with local API tests, then run browser tests |
+| [sentry-react](https://github.com/nemo-crypto/sentry-react) | Inspect a scrubbed error in the local event console |
+| [agent](https://github.com/nemo-crypto/agent) | Start with the full-stack task demo or Go wallet monitor |
+| [face-recognition-app](https://github.com/nemo-crypto/face-recognition-app) | Run the Go service and open the Web verification page |
+
+### Web3, market data, and payments
+
+| Project | First exercise |
+| --- | --- |
+| [Web3](https://github.com/nemo-crypto/Web3) | Learn wallets, confirmations, and block explorers |
+| [SmartContract](https://github.com/nemo-crypto/SmartContract) | Run local tests for an escrow order |
+| [tg-dapp-frontend-template](https://github.com/nemo-crypto/tg-dapp-frontend-template) | Preview the points flow, then deploy to Telegram |
+| [SignalAtlas](https://github.com/nemo-crypto/SignalAtlas) | Compare the signal dashboard with the large-trade tracker |
+| [gogogo](https://github.com/nemo-crypto/gogogo) | Start with Go tests and explore the paper-trading dashboard |
+| [pay](https://github.com/nemo-crypto/pay) | Complete a local order with mock checkout |
 
 <a name="stack"></a>
 
