@@ -61,6 +61,8 @@ My work spans public blockchain applications, prediction markets, and exchange p
 
 ## 📚 Projects to Explore
 
+If you are new to the stack, start with [express](https://github.com/nemo-crypto/express) to follow a request through an API, then try [Next.js](https://github.com/nemo-crypto/Next.js) to see how a page consumes data. For Web3, start with the [Web3 course](https://github.com/nemo-crypto/Web3), then run the local escrow tests in [SmartContract](https://github.com/nemo-crypto/SmartContract).
+
 ### Frontend and mobile
 
 | Project | First exercise |

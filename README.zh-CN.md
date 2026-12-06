@@ -61,6 +61,8 @@
 
 ## 📚 项目入口
 
+刚开始学全栈，可以先用 [express](https://github.com/nemo-crypto/express) 跟一遍请求，再到 [Next.js](https://github.com/nemo-crypto/Next.js) 看页面如何消费数据。想学链上开发，可以先看 [Web3 课程](https://github.com/nemo-crypto/Web3)，随后在 [SmartContract](https://github.com/nemo-crypto/SmartContract) 跑一次本地订单托管测试。
+
 ### 前端与跨端
 
 | 项目 | 第一个练习 |
